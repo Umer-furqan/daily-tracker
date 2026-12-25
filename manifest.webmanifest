@@ -1,0 +1,17 @@
+{
+ "name": "Daily tracker",
+ "short_name": "Tracker",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f2f2f7",
+ "theme_color": "#b9d6fb",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
